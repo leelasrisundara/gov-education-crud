@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    background: #eef3f9;
+}
+
+header {
+    background: #0b3c5d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.container {
+    width: 70%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+}
+
+input, button {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+}
+
+button {
+    background: #0b3c5d;
+    color: white;
+    border: none;
+}
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #0b3c5d;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
