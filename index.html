@@ -13,24 +13,30 @@
 </header>
 
 <div class="container">
-    <h2>Student Scholarship Management</h2>
+    <h2>Student Scholarship Management System</h2>
 
     <form id="studentForm">
         <input type="hidden" id="index">
 
-        <input type="text" id="name" placeholder="Student Name" required>
-        <input type="text" id="course" placeholder="Course" required>
-        <input type="number" id="amount" placeholder="Scholarship Amount" required>
+        <input type="text" id="name" placeholder="Student Full Name" required>
+        <input type="text" id="college" placeholder="College Name" required>
+        <input type="text" id="course" placeholder="Course Name" required>
+        <input type="number" id="amount" placeholder="Scholarship Amount (₹)" required>
+        <input type="text" id="phone" placeholder="Mobile Number" required>
+        <input type="text" id="studentId" placeholder="Student ID / Aadhaar No" required>
 
-        <button type="submit">Save</button>
+        <button type="submit">Save Student Record</button>
     </form>
 
     <table>
         <thead>
             <tr>
                 <th>Name</th>
+                <th>College</th>
                 <th>Course</th>
                 <th>Amount</th>
+                <th>Phone</th>
+                <th>ID</th>
                 <th>Action</th>
             </tr>
         </thead>
@@ -39,9 +45,10 @@
 </div>
 
 <footer>
-    © 2026 Government Education Portal
+    © 2026 Ministry of Education | Government of India
 </footer>
 
 <script src="script.js"></script>
 </body>
 </html>
+
